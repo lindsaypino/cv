@@ -5,7 +5,7 @@ LaTeX sources for Lindsay K. Pino's CV, short CV, and resume.
 | Source | Output | Purpose |
 | --- | --- | --- |
 | `pino_cv.tex` | `pino_cv.pdf` | Full CV — all publications, talks, posters, service, teaching |
-| `pino_cv-short.tex` | `pino_cv-short.pdf` | Condensed CV — selected publications and talks |
+| `pino_cv-short.tex` | `pino_cv-short.pdf` | Two-page CV — selected publications and talks; cut entries are commented out |
 | `pino_resume.tex` | `pino_resume.pdf` | Industry resume — employment first, heavily trimmed |
 
 Every build also drops a dated duplicate beside each output —

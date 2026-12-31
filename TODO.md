@@ -437,6 +437,10 @@ Worth checking alongside memory, since they are cheap:
 - [x] **Rebuild and commit `pino_cv.pdf`.** Done 2026-11-18 in #4 (merged as
       `82e5837`), built from `36ce45d` on LPTHINKPAD: 11 pages, no overfull,
       underfull or LaTeX warnings. The previous PDF was from `e950458`.
+- [x] **Sync and rebuild, 2026-12-31.** Author names checked against PubMed and
+      corrected in all three documents. The short CV and resume had stopped at
+      Jan 2026; both now carry the 2026 talks and preprints. Audit exits 0, and
+      a fresh OpenAlex pull the same day found no new works.
 - [ ] **Review what is `\hide{}`-wrapped.** No record that this pass was done.
       Once it is, rebuild and commit `pino_cv.pdf` again.
 
